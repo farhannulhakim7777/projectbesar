@@ -1,0 +1,198 @@
+Tentang Kami
+#tentang img {
+  border-radius: 16px !important; /* pakai !important biar maksa override */
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.15);
+}
+#tentang {
+  background: url('/img/utamahero.jpg') center/cover no-repeat fixed;
+  background-attachment: fixed; /* bikin parallax */
+  background-size: cover;
+  background-position: center;
+  color: #fff;
+  position: relative;
+  z-index: 1;
+  font-weight: 500;
+}
+#tentang::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: rgba(0, 0, 0, 0.3);
+  z-index: -1;
+}
+/* ===== Extra Small Device Fix (≤ 400px) ===== */
+@media (max-width: 400px) {
+  body {
+    font-size: 14px;
+  }
+
+  #layanan .card img {
+    max-height: 150px;
+    padding: 5px;
+  }
+
+  #produk .produk-item img {
+    max-height: 140px;
+  }
+
+  #tentang img {
+    max-height: 200px;
+  }
+
+  .navbar-brand img {
+    height: 55px; /* biar logo ga makan tempat */
+  }
+}
+
+/* ===== Tentang Kami Responsive Fix ===== */
+/* ===== TENTANG KAMI - DESKTOP (default bootstrap) ===== */
+#tentang .row {
+  display: flex;
+  align-items: center;
+}
+#tentang img {
+  border-radius: 16px;
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.15);
+  max-width: 100%;
+  height: auto;
+}
+#tentang h2 {
+  margin-bottom: 20px;
+  font-size: 2rem;
+  text-align: left;
+}
+#tentang p {
+  font-size: 16px;
+  line-height: 1.7;
+  text-align: justify;
+}
+
+/* ===== TABLET (≤ 991px) ===== */
+@media (max-width: 991px) {
+  #tentang h2 {
+    font-size: 1.8rem;
+    text-align: center;
+  }
+  #tentang p {
+    font-size: 15px;
+    text-align: center;
+  }
+  #tentang img {
+    max-height: 320px;
+    margin-bottom: 20px;
+  }
+}
+
+/* ===== MOBILE (≤ 767px) ===== */
+@media (max-width: 767px) {
+  #tentang .row {
+    flex-direction: column; /* gambar di atas, teks di bawah */
+    text-align: center;
+  }
+  #tentang h2 {
+    font-size: 1.6rem;
+    text-align: center;
+  }
+  #tentang img {
+    max-width: 90%;
+    margin: 0 auto 15px auto;
+    display: block;
+  }
+  #tentang p {
+    font-size: 14px;
+    line-height: 1.6;
+    text-align: center;
+    padding: 0 10px;
+  }
+}
+
+
+/* ===== HP kecil banget (≤ 400px) ===== */
+@media (max-width: 400px) {
+  #tentang img {
+    max-width: 100%;
+  }
+  #tentang h2 {
+    font-size: 1.4rem;
+  }
+  #tentang p {
+    font-size: 14px;
+    padding: 0 8px;
+  }
+}
+/* Heading h2 di mobile selalu center */
+@media (max-width: 768px) {
+  section h2 {
+    text-align: center;
+    left: 50% !important;
+    transform: translateX(-50%) !important;
+    display: block;
+  }
+}
+#tentang h2 {
+  margin-bottom: 2rem;
+}
+
+#tentang img {
+  max-width: 100%;
+  height: auto;
+  border-radius: 16px;
+  margin-bottom: 20px;
+}
+
+#tentang p {
+  font-size: 16px;
+  line-height: 1.7;
+  text-align: justify;
+}
+
+@media (max-width: 576px) {
+  #tentang p {
+    font-size: 14px;
+    text-align: center; /* biar teks lebih enak dibaca di HP */
+  }
+}
+
+/* produk kecil */
+/* Produk grid biar 2 kolom di HP */
+#produk .produk-item {
+  flex: 0 0 50%;
+  max-width: 50%;
+}
+
+@media (min-width: 768px) {
+  #produk .produk-item {
+    flex: 0 0 33.3333%;
+    max-width: 33.3333%; /* kembali 3 kolom di tablet/desktop */
+  }
+}
+
+/* mitra kecil */
+/* ===== PRODUK & MITRA RESPONSIVE GRID ===== */
+
+/* HP kecil → 2 kolom */
+#produk .produk-item,
+#mitra .col-sm-6 {
+  flex: 0 0 50%;
+  max-width: 50%;
+}
+
+/* Tablet & Desktop → 3 kolom */
+@media (min-width: 768px) {
+  #produk .produk-item,
+  #mitra .col-sm-6 {
+    flex: 0 0 33.3333%;
+    max-width: 33.3333%;
+  }
+}
+
+
+/* desktop tentang kami */
+
+
+
+
+
